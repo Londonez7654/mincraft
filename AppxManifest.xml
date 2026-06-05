@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Package xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10" xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4" xmlns:iot2="http://schemas.microsoft.com/appx/manifest/iot/windows10/2" xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities" xmlns:mp="http://schemas.microsoft.com/appx/2014/phone/manifest" xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10" IgnorableNamespaces="uap mp build rescap desktop4 iot2" xmlns:build="http://schemas.microsoft.com/developer/appx/2015/build">
+  <Identity Name="Microsoft.MinecraftDerosid" Publisher="CN=derosid" Version="1.1.500.0" ProcessorArchitecture="x64" />
+  <mp:PhoneIdentity PhoneProductId="e90df8bd-dc71-43be-b7ef-648205f09325" PhonePublisherId="c0566bf3-b08a-4984-9de3-63aea1f3eba6" />
+  <Properties>
+    <DisplayName>Minecraft 1.1.5</DisplayName>
+    <PublisherDisplayName>derosid</PublisherDisplayName>
+    <Logo>UAP.Assets\minecraft\icons\MCLogo.scale-200.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Universal" MinVersion="10.0.10240.0" MaxVersionTested="10.0.14393.0" />
+     <PackageDependency Name="Microsoft.VCLibs.140.00" MinVersion="14.0.24123.0" Publisher="CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="EN-US" />
+    <Resource Language="DE-DE" />
+    <Resource Language="ES-ES" />
+    <Resource Language="ES-MX" />
+    <Resource Language="FR-FR" />
+    <Resource Language="FR-CA" />
+    <Resource Language="IT-IT" />
+    <Resource Language="JA-JP" />
+    <Resource Language="KO-KR" />
+    <Resource Language="PT-BR" />
+    <Resource Language="PT-PT" />
+    <Resource Language="RU-RU" />
+    <Resource Language="ZH-CN" />
+    <Resource Language="ZH-TW" />
+  </Resources>
+  <Applications>
+    <Application Id="App" Executable="Minecraft.Windows.exe" EntryPoint="Minecraft_Win10.App" desktop4:SupportsMultipleInstances="true" iot2:SupportsMultipleInstances="true">
+      <uap:VisualElements DisplayName="Minecraft 1.1.5" Square150x150Logo="UAP.Assets\minecraft\icons\MCLogo.png" Square44x44Logo="UAP.Assets\minecraft\icons\Logo.png" Description="Minecraft Windows 10 Edition" BackgroundColor="#000000">
+        <uap:DefaultTile Square310x310Logo="UAP.Assets\minecraft\icons\MCSquare310x310Logo.png" Wide310x150Logo="UAP.Assets\minecraft\icons\MCWide310x150Logo.png" Square71x71Logo="UAP.Assets\minecraft\icons\MCSquare71x71Logo.png" ShortName="Minecraft">
+          <uap:ShowNameOnTiles>
+            <uap:ShowOn Tile="square150x150Logo" />
+            <uap:ShowOn Tile="wide310x150Logo" />
+            <uap:ShowOn Tile="square310x310Logo" />
+          </uap:ShowNameOnTiles>
+        </uap:DefaultTile>
+        <uap:SplashScreen Image="UAP.Assets\minecraft\icons\MCSplashScreen.png" BackgroundColor="#000000" />
+        <uap:InitialRotationPreference>
+          <uap:Rotation Preference="landscape" />
+          <uap:Rotation Preference="landscapeFlipped" />
+        </uap:InitialRotationPreference>
+      </uap:VisualElements>
+      <Extensions>
+        <uap:Extension Category="windows.fileTypeAssociation" EntryPoint="App2">
+          <uap:FileTypeAssociation Name="mctemplate">
+            <uap:DisplayName>MCTEMPLATE</uap:DisplayName>
+            <uap:InfoTip>Launch Minecraft and import world template</uap:InfoTip>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.MCTEMPLATE</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation" EntryPoint="App2">
+          <uap:FileTypeAssociation Name="mcaddon">
+            <uap:DisplayName>MCADDON</uap:DisplayName>
+            <uap:InfoTip>Launch Minecraft and import addon</uap:InfoTip>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.MCADDON</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="minecraft" />
+        </uap:Extension>
+        <uap:Extension Category="windows.protocol">
+          <uap:Protocol Name="ms-xbl-multiplayer" />
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation" EntryPoint="App2">
+          <uap:FileTypeAssociation Name="mcworld">
+            <uap:DisplayName>MCWORLD</uap:DisplayName>
+            <uap:InfoTip>Launch Minecraft and import world</uap:InfoTip>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.MCWORLD</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation" EntryPoint="App2">
+          <uap:FileTypeAssociation Name="mcpack">
+            <uap:DisplayName>MCPACK</uap:DisplayName>
+            <uap:InfoTip>Launch Minecraft and import resource pack</uap:InfoTip>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.MCPACK</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+        <uap:Extension Category="windows.fileTypeAssociation" EntryPoint="App2">
+          <uap:FileTypeAssociation Name="mcshortcut">
+            <uap:DisplayName>MCSHORTCUT</uap:DisplayName>
+            <uap:InfoTip>Launch Minecraft and load world</uap:InfoTip>
+            <uap:SupportedFileTypes>
+              <uap:FileType>.MCSHORTCUT</uap:FileType>
+            </uap:SupportedFileTypes>
+          </uap:FileTypeAssociation>
+        </uap:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <Capability Name="internetClientServer" />
+    <Capability Name="privateNetworkClientServer" />
+    <rescap:Capability Name="runFullTrust" />
+    <rescap:Capability Name="allowElevation" />
+    <DeviceCapability Name="0b6cce76-2100-4c02-919e-01555ecba665" />
+  </Capabilities>
+  <build:Metadata>
+    <build:Item Name="cl.exe" Version="19.10.25017.0 built by: VCTOOLSD15RTM" />
+    <build:Item Name="VisualStudio" Version="15.0" />
+    <build:Item Name="OperatingSystem" Version="10.0.14393.0 (rs1_release.160715-1616)" />
+    <build:Item Name="Microsoft.Build.AppxPackage.dll" Version="15.0.26228.0" />
+    <build:Item Name="ProjectGUID" Value="{49A847BB-587A-F98A-221F-EA92FD3211A6}" />
+    <build:Item Name="Microsoft.Windows.UI.Xaml.Build.Tasks.dll" Version="15.0.26228.0" />
+    <build:Item Name="WindowsMobile" Version="10.0.10240.0" />
+    <build:Item Name="MakePri.exe" Version="10.0.14393.795 (rs1_release_sec.170105-1850)" />
+  </build:Metadata>
+</Package>
